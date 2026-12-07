@@ -98,3 +98,7 @@ details.texte p { margin: 0 0 8px; font-size: 15px; }
 .pied { background: var(--noir); color: #CFCFCF; font-size: 14px; }
 .pied .enveloppe { padding-top: 22px; padding-bottom: 26px; }
 .pied a { color: #fff; }
+
+/* Hors-série : badge sur la carte, cadre noir plus épais */
+.carte.hs { border-width: 3px; }
+.badge-hs { display: inline-block; margin-bottom: 6px; background: var(--noir); color: #fff; font: 700 12px/1.2 "Oswald", Arial, sans-serif; text-transform: uppercase; padding: 3px 7px; }
